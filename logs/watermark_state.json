@@ -1,0 +1,8 @@
+{
+  "last_processed_batch": "2026_12_15",
+  "processed_files": [
+    "data/raw/customers_2026_12_15.csv",
+    "data/raw/products_2026_12_15.csv",
+    "data/raw/sales_2026_12_15.csv"
+  ]
+}

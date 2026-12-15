@@ -1,0 +1,5 @@
+transaction_date,store_id,city,category,total_orders,total_units,gross_revenue
+2026-12-15,BLR-02,Bengaluru,Electronics,1,1,2499.0
+2026-12-15,CHN-01,Chennai,Accessories,1,2,1998.0
+2026-12-15,HYD-01,Hyderabad,Electronics,1,2,1598.0
+2026-12-15,MUM-01,Mumbai,Accessories,1,1,1299.0

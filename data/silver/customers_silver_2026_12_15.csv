@@ -1,0 +1,6 @@
+customer_id,customer_name,email,city,signup_date,_ingested_at,_source_file
+C101,Aarav Sharma,aarav.sharma@email.com,Hyderabad,2025-01-15,2026-12-15T14:41:54.785024+00:00,customers_2026_12_15.csv
+C102,Priya Nair,priya.nair@email.com,Bengaluru,2025-02-15,2026-12-15T14:41:54.785024+00:00,customers_2026_12_15.csv
+C103,Rohan Verma,unknown@retail.local,Mumbai,2025-03-10,2026-12-15T14:41:54.785024+00:00,customers_2026_12_15.csv
+C104,Sneha Reddy,sneha.reddy@email.com,Hyderabad,2025-04-05,2026-12-15T14:41:54.785024+00:00,customers_2026_12_15.csv
+C105,Vikram Rao,vikram.rao@email.com,Chennai,2025-05-20,2026-12-15T14:41:54.785024+00:00,customers_2026_12_15.csv
