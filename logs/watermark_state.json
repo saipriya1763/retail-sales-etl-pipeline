@@ -3,6 +3,9 @@
   "processed_files": [
     "data/raw/customers_2026_12_15.csv",
     "data/raw/products_2026_12_15.csv",
-    "data/raw/sales_2026_12_15.csv"
+    "data/raw/sales_2026_12_15.csv",
+    "data/raw/customers_2026_12_16.csv",
+    "data/raw/products_2026_12_16.csv",
+    "data/raw/sales_2026_12_16.csv"
   ]
 }

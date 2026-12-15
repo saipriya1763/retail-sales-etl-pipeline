@@ -1,0 +1,23 @@
+{
+  "batch_date": "2026_12_16",
+  "execution_timestamp": "2026-12-15T14:50:43.246000+00:00",
+  "tables": {
+    "customers": {
+      "raw_count": 2,
+      "valid_count": 2,
+      "duplicates_removed": 0
+    },
+    "products": {
+      "raw_count": 2,
+      "valid_count": 2,
+      "rejected_count": 0
+    },
+    "sales": {
+      "raw_count": 3,
+      "valid_count": 2,
+      "quarantined_count": 1,
+      "duplicates_removed": 0,
+      "rule_violations": 1
+    }
+  }
+}

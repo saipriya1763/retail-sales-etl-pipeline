@@ -1,0 +1,3 @@
+transaction_date,store_id,city,category,total_orders,total_units,gross_revenue
+2026-12-16,HYD-01,Hyderabad,Electronics,1,1,3499.0
+2026-12-16,HYD-02,Hyderabad,Electronics,1,2,1598.0

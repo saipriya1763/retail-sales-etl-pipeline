@@ -1,0 +1,4 @@
+﻿transaction_id,customer_id,product_id,store_id,quantity,total_amount,transaction_date
+T9008,C106,P206,HYD-01,1,3499.00,2026-12-16
+T9009,C101,P201,HYD-02,2,1598.00,16/12/2026
+T9010,C106,P206,HYD-01,0,0.00,2026-12-16

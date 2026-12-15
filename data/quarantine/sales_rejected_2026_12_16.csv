@@ -1,0 +1,2 @@
+transaction_id,customer_id,product_id,store_id,quantity,total_amount,transaction_date,_ingested_at,_source_file,rejection_reason
+T9010,C106,P206,HYD-01,0,0.0,2026-12-16,2026-12-15T14:50:43.202785+00:00,sales_2026_12_16.csv,INVALID_NEGATIVE_OR_ZERO_AMOUNT
