@@ -1,5 +1,5 @@
 transaction_id,customer_id,product_id,store_id,quantity,total_amount,transaction_date,_ingested_at,_source_file,customer_name,city,product_name,category,unit_price
-T9001,C101,P201,HYD-01,2,1598.0,2026-12-15,2026-12-15T14:50:49.551706+00:00,sales_2026_12_15.csv,Aarav Sharma,Hyderabad,Wireless Mouse,Electronics,799.0
-T9002,C102,P202,BLR-02,1,2499.0,2026-12-15,2026-12-15T14:50:49.551706+00:00,sales_2026_12_15.csv,Priya Nair,Bengaluru,Mechanical Keyboard,Electronics,2499.0
-T9003,C103,P203,MUM-01,1,1299.0,2026-12-15,2026-12-15T14:50:49.551706+00:00,sales_2026_12_15.csv,Rohan Verma,Mumbai,USB-C Hub,Accessories,1299.0
-T9006,C105,P204,CHN-01,2,1998.0,2026-12-15,2026-12-15T14:50:49.551706+00:00,sales_2026_12_15.csv,Vikram Rao,Chennai,Laptop Stand,Accessories,999.0
+T9001,C101,P201,HYD-01,2,1598.0,2026-12-15,2026-12-15T14:51:29.995314+00:00,sales_2026_12_15.csv,Aarav Sharma,Hyderabad,Wireless Mouse,Electronics,799.0
+T9002,C102,P202,BLR-02,1,2499.0,2026-12-15,2026-12-15T14:51:29.995314+00:00,sales_2026_12_15.csv,Priya Nair,Bengaluru,Mechanical Keyboard,Electronics,2499.0
+T9003,C103,P203,MUM-01,1,1299.0,2026-12-15,2026-12-15T14:51:29.995314+00:00,sales_2026_12_15.csv,Rohan Verma,Mumbai,USB-C Hub,Accessories,1299.0
+T9006,C105,P204,CHN-01,2,1998.0,2026-12-15,2026-12-15T14:51:29.995314+00:00,sales_2026_12_15.csv,Vikram Rao,Chennai,Laptop Stand,Accessories,999.0
