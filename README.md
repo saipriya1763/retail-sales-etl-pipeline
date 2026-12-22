@@ -1,11 +1,19 @@
 # End-to-End Retail Sales Data Engineering Pipeline
 
-Medallion ETL pipeline (Bronze -> Silver -> Gold + Quarantine) built with Python, PySpark/Databricks, Snowflake SQL, and Unix Shell Scripting.
+An automated ETL pipeline implementing the **Medallion Architecture (Bronze → Silver → Gold + Quarantine)** using **Python, PySpark/Databricks, Snowflake SQL, and Unix Shell Scripting**.
 
-## Run & Test
+## Architecture & Workflow
 
-`ash
-python src/etl_pipeline.py --batch-date 2026_12_15 --simulate-failure
-python src/etl_pipeline.py --batch-date 2026_12_16
-python -m pytest -v
-`
+```text
+Raw CSV Feeds (Customers, Products, Sales)
+   │
+   ▼
+Bronze Layer  ──► Raw immutable data + UTC ingestion timestamps & source lineage
+   │
+   ▼
+Silver Layer  ──► Deduplication, date normalization, amount & FK validation
+   ├──► Quarantine Layer  ──► Rejected rows with explicit rejection_reason tags
+   └──► Gold Layer        ──► Star-schema Dimensions/Facts + store aggregations
+                               │
+                               ▼
+                    Snowflake SQL / Warehouse & ETL_AUDIT_LOG Reconciliation
